@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion</title>
+    <link rel="stylesheet" href="https://cdn.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        section {
+            width: 50%;
+            border: 1px solid;
+            border-radius: 5px;
+            margin-left: 25%;
+        }
+
+        h4 {
+            text-align: center;
+            background-color: rgb(187, 194, 194);
+            padding: 14px;
+        }
+
+        #info {
+            background-color: rgba(77, 169, 190, 0.317);
+            padding: 13px;
+            margin: 5px;
+            color: rgb(33, 152, 199);
+        }
+
+        #M1 {
+            background-color: rgba(203, 122, 16, 0.785);
+             padding: 10px;
+        }
+
+        #M2 {
+            background-color: rgba(31, 31, 205, 0.756);
+            padding: 10px;
+        }
+
+        a {
+            background-color: rgba(42, 190, 106, 0.804);
+             padding: 10px;
+        }
+
+
+        #S1 {
+            background-color: rgba(0, 255, 255, 0.662);
+            margin-left: 50%;
+            padding: 8px;
+        }
+
+
+        .input-box {
+            display: flex;
+            align-items: center;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 0 10px;
+            margin-bottom: 15px;
+            margin-left: 15%;
+            margin-right: 15%;
+        }
+
+        .input-box i {
+            color: #777;
+            margin-right: 10px;
+        }
+
+        .input-box input {
+            border: none;
+            outline: none;
+            width: 100%;
+            padding: 10px 0;
+        }
+
+        #div1 {
+            background-color: rgba(91, 244, 244, 0.546);
+            padding: 14px;
+        }
+
+        #div2 {
+            background-color: #b9b8b856;
+            margin-top: 2%;
+            margin-left: 4%;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <h4>Espace étudiants</h4>
+        <div id="div1"> Veuillez renseigner le nom d'utilisateur et le mot de passe</div><br><br>
+        <form>
+            <div class="input-box">
+                <i class="fa fa-user"></i>
+                <input type="text" placeholder="Nom d'utilisateur">
+            </div><br>
+            <div class="input-box">
+                <i class="fa fa-lock"></i>
+                <input type="password" placeholder="Mot de passe">
+            </div><br>
+            <div>
+                <button id="S1">Se connecter</button>
+            </div><br>
+        </form>
+    </section>
+    <section id="s11">
+        <div id="div2">
+            <button id="M1">Mot de passe oublié?</button>
+            <button id="M2">Vérifier autorisation?</button>
+            <a href="COMPTE.html">Créer un compte</a>
+        </div>
+
+    </section>
+</body>
+
+</html>

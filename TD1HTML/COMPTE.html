@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h4 {
+            text-align: center;
+            background-color: rgba(195, 210, 210, 0.916);
+            padding: 14px;
+        }
+
+        input {
+            margin-left: 62%;
+            text-align: center solid;
+            padding: 6px;
+            align-items: flex-start;
+            margin-top: ;
+        }
+
+        select {
+            margin-left: 56%;
+            text-align: center;
+        }
+
+        #N {
+            margin-left: 63%;
+            text-align: center;
+        }
+
+        button {
+            background-color: rgba(8, 224, 240, 0.801);
+            margin-left: 4%;
+        }
+
+        section {
+            width: 50%;
+            border: 1px solid;
+            border-radius: 5px;
+            margin-left: 25%;
+        }
+
+        #l {
+            width: 50%;
+            margin-left: 25%;
+            background-color: rgba(223, 238, 229, 0);
+
+        }
+
+        label {
+            margin-left: 2%;
+            align-items: flex-end;
+            display: flex;
+            margin-top: 30px;
+
+        }
+
+        #V1 {
+            margin-left: 35%;
+            padding: 10px;
+            background-color: rgba(31, 173, 90, 0.92);
+
+        }
+
+        #A11 {
+
+            padding: 10px;
+            background-color: rgba(201, 48, 17, 0.874);
+        }
+
+        li {
+            color: red;
+        }
+        #L1{
+
+            background-color: rgba(164, 157, 157, 0.153);
+            margin: 13px;
+        }
+    </style>
+</head>
+
+<body>
+    <section id="l">
+        <h4>Création de votre compte d'accés</h4>
+        <ul>
+            <li>Tous les champs sont obligatoires</li>
+        </ul>
+        <ul>
+            <li>Le mot de passe doit contenir 8 caractéres minimum avec un <br> mélange de chiffres et de lettres. </li>
+        </ul>
+    </section>
+    <section>
+
+
+        <label for="Type d'identifiant:">Type d'identifiant:</label>
+        <select>
+            <option value="">Selectionnez le type d'identifiant</option>
+            <option value="Matricule étudiant">Matricule étudiant</option>
+            <option value="Numéro d'inscription">Numéro d'inscription</option>
+            <option value="Numéro carte étudiant">Numéro carte étudiant</option>
+            <option value="Numéro de dossier académique">Numéro de dossier académique</option>
+
+        </select><br><br>
+        <div id="L1">
+        <label for="votre idendifiant:">votre idendifiant:</label>
+        <input type="text" placeholder="Votre identifiant">
+        </div><br><br>
+        <label for="nom:">nom:</label>
+        <input type="text" id="N" placeholder="Nom de famille"><br><br>
+        <div id="L1">
+        <label for="Prénoms:">Prénoms:</label>
+        <input type="text" placeholder="Prénoms">
+        </div><br><br>
+        <label for="Mot de passe:">Mot de passe:</label>
+        <input type="text" placeholder="Créer un mot de passe pour la connexion"><br><br>
+        <div id="L1">
+        <label for="Confirmation du mot de passe:">Confirmation du mot de passe:</label>
+        <input type="text" placeholder="Confirmer votre mot de passe">
+        </div><br><br>
+        <label for="E-mail personnel:">E-mail personnel:</label>
+        <input type="text" placeholder="E-mail personnel">
+        <div id="L1">
+        <label for="captcha">captcha:</label>
+        <input type="text" placeholder="Saisissez les caractéres ci-dessous"><br><br>
+        </div><br><br>
+        <button>Régénérer</button><br><br>
+    </section><br><br>
+
+    <button id="V1">Valider</button>
+    <button id="A11">Annuler</button>
+
+</body>
+
+</html>
